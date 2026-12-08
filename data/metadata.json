@@ -1,0 +1,15 @@
+{
+  "tenant": "DEMO-TENANT",
+  "frozen_commit": "9dd561009dacc7694320a1073de9e05e5627ad48",
+  "code_hash": "457070bff36b49b1f72d94a773d03e12c88610c57675d59ab03ae7cfe8cddf42",
+  "registry_hash": "4832353eb138db4a08eaa01d1076bed12af12f6433890210d70bd676ab2efc08",
+  "model": "qwen3.5:4b",
+  "model_digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
+  "scenario_sha256": "f980bc7c57d43005d3b6b6bd50ef3a36170642307f5bf8f231476adcb95ae851",
+  "record_count": 11,
+  "head": "c83e2f3b9c47398d45e1ea7f37d733034e9c2e0c6d546b6042c90c1ce7dd14c6",
+  "public_key_id": "ed25519:b43372bdc6155e02",
+  "recorded_at_utc": "2026-12-07T18:00:44.625Z",
+  "scenario_11_sha256": "531e0fdf7420d7ce5e34e869f5708742fef2d3a469022629c5100ee81edd2074",
+  "scenario_11_recorded_at_utc": "2026-12-07T18:00:59.799Z"
+}
