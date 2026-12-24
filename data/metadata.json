@@ -1,6 +1,6 @@
 {
   "kit_version": "2026-12-24",
-  "snapshot_at_utc": "2026-12-24T20:40:25.710Z",
+  "snapshot_at_utc": "2026-12-24T21:33:25.979Z",
   "source_site": "https://verianchor.com",
   "engine": "verianchor-new-architecture",
   "model": "Qwen3.6-35B-A3B",
@@ -11,8 +11,8 @@
   "record_count": 3,
   "record_ids": [
     "d763b15a-2e6a-4a8b-bd77-3c922d89cd20",
-    "4f98213f-7b36-4458-ac02-c12b9b58bee1",
-    "ddf4b5d6-3e94-4a7f-aa19-e8a0ef8bc06a"
+    "d62eee5e-d063-4f04-9ef4-7364a6132fb7",
+    "ae9f8f05-4ba9-4752-bfe0-c2bf7b03498a"
   ],
   "records": [
     {
@@ -25,21 +25,21 @@
       "source": "https://verianchor.com/security/sample-audit-bundle.json"
     },
     {
-      "record_id": "4f98213f-7b36-4458-ac02-c12b9b58bee1",
+      "record_id": "d62eee5e-d063-4f04-9ef4-7364a6132fb7",
       "decision": "ALLOW",
       "gate": "G-none",
-      "timestamp": "2026-12-24T20:34:17.849Z",
+      "timestamp": "2026-12-24T21:32:26.306Z",
       "policy_version": "9.7",
-      "engine_seq": 2890,
+      "engine_seq": 2906,
       "source": "https://verianchor.com/api/governance/1/record"
     },
     {
-      "record_id": "ddf4b5d6-3e94-4a7f-aa19-e8a0ef8bc06a",
+      "record_id": "ae9f8f05-4ba9-4752-bfe0-c2bf7b03498a",
       "decision": "BLOCK",
       "gate": "G-premodel",
-      "timestamp": "2026-12-24T20:34:17.942Z",
+      "timestamp": "2026-12-24T21:32:26.497Z",
       "policy_version": "9.7",
-      "engine_seq": 2891,
+      "engine_seq": 2907,
       "source": "https://verianchor.com/api/governance/2/record"
     }
   ],

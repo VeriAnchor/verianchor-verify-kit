@@ -23,8 +23,8 @@ All three are **synthetic demo data** from the public sandbox at https://verianc
 | # | Record id | Decision | Source |
 |---|---|---|---|
 | 1 | `d763b15a-2e6a-4a8b-bd77-3c922d89cd20` | BLOCK (G-premodel) | https://verianchor.com/security/sample-audit-bundle.json (fixed sample record, 2026-12-22) |
-| 2 | `4f98213f-7b36-4458-ac02-c12b9b58bee1` | ALLOW | https://verianchor.com/api/governance/1/record (seeded demo row, 2026-12-24) |
-| 3 | `ddf4b5d6-3e94-4a7f-aa19-e8a0ef8bc06a` | BLOCK (G-premodel) | https://verianchor.com/api/governance/2/record (seeded demo row, 2026-12-24) |
+| 2 | `d62eee5e-d063-4f04-9ef4-7364a6132fb7` | ALLOW | https://verianchor.com/api/governance/1/record (seeded demo row, 2026-12-24) |
+| 3 | `ae9f8f05-4ba9-4752-bfe0-c2bf7b03498a` | BLOCK (G-premodel) | https://verianchor.com/api/governance/2/record (seeded demo row, 2026-12-24) |
 
 Record 1 is a fixed record that stays the same. Records 2 and 3 are the two seeded governance rows the demo site created when its demo data was last reset; the site can reset them again, and their ids may change. That is why `verify.js` can also check a single record you download yourself: open https://verianchor.com/api/governance/1/record (or any `/api/governance/<id>/record` or `/api/engine-records/<id>`), save the response, and run `node verify.js --record <file>` (see "Verifying a record from the site" below).
 
@@ -67,8 +67,8 @@ records checked: 3 (signed decision records)
   Ed25519 signatures by this key:          3/3 valid
   signed content (canonical JSON):         3/3 unchanged since signing
   record d763b15a-2e6a-4a8b-bd77-3c922d89cd20
-  record 4f98213f-7b36-4458-ac02-c12b9b58bee1
-  record ddf4b5d6-3e94-4a7f-aa19-e8a0ef8bc06a
+  record d62eee5e-d063-4f04-9ef4-7364a6132fb7
+  record ae9f8f05-4ba9-4752-bfe0-c2bf7b03498a
 metadata: record_count, record_ids and public key match
 note: 1 record(s) do not name a key id; for those the signature was checked against the supplied key only
 note: a valid signature proves this key issued the record and that it has not changed since; it does not prove the decision was right
@@ -105,7 +105,7 @@ Copy `record.json` to `tampered.json` and change one field, for example `"decisi
 ```
 node verify.js --record tampered.json --key public_key.pem
 ...
-RESULT: FAIL (4f98213f-7b36-4458-ac02-c12b9b58bee1): BAD_SIGNATURE — the Ed25519 signature does not verify with the supplied public key (the record was changed after signing, or was signed by a different key)
+RESULT: FAIL (d62eee5e-d063-4f04-9ef4-7364a6132fb7): BAD_SIGNATURE — the Ed25519 signature does not verify with the supplied public key (the record was changed after signing, or was signed by a different key)
 ```
 
 Cases tried on copies of the snapshot:
@@ -157,8 +157,8 @@ That snapshot was published together with an OpenTimestamps proof (`head.txt.ots
 | # | معرّف السجل | القرار | المصدر |
 |---|---|---|---|
 | 1 | `d763b15a-2e6a-4a8b-bd77-3c922d89cd20` | BLOCK (G-premodel) | https://verianchor.com/security/sample-audit-bundle.json (سجل عيّنة ثابت بتاريخ 2026-12-22) |
-| 2 | `4f98213f-7b36-4458-ac02-c12b9b58bee1` | ALLOW | https://verianchor.com/api/governance/1/record (صف تجريبي مُهيّأ بتاريخ 2026-12-24) |
-| 3 | `ddf4b5d6-3e94-4a7f-aa19-e8a0ef8bc06a` | BLOCK (G-premodel) | https://verianchor.com/api/governance/2/record (صف تجريبي مُهيّأ بتاريخ 2026-12-24) |
+| 2 | `d62eee5e-d063-4f04-9ef4-7364a6132fb7` | ALLOW | https://verianchor.com/api/governance/1/record (صف تجريبي مُهيّأ بتاريخ 2026-12-24) |
+| 3 | `ae9f8f05-4ba9-4752-bfe0-c2bf7b03498a` | BLOCK (G-premodel) | https://verianchor.com/api/governance/2/record (صف تجريبي مُهيّأ بتاريخ 2026-12-24) |
 
 السجل 1 سجل ثابت لا يتغيّر. أما السجلان 2 و3 فهما صفّا الحوكمة التجريبيان اللذان أنشأهما الموقع عند آخر إعادة تهيئة لبيانات العرض؛ قد يعيد الموقع تهيئتهما فتتغيّر معرّفاتهما. لهذا يستطيع `verify.js` فحص أي سجل تنزّله بنفسك: افتح https://verianchor.com/api/governance/1/record (أو أي `/api/governance/<id>/record` أو `/api/engine-records/<id>`)، احفظ الاستجابة، وشغّل `node verify.js --record <file>` (انظر «التحقق من سجل من الموقع» أدناه).
 
