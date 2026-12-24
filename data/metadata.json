@@ -1,15 +1,47 @@
 {
-  "tenant": "DEMO-TENANT",
-  "frozen_commit": "9dd561009dacc7694320a1073de9e05e5627ad48",
-  "code_hash": "457070bff36b49b1f72d94a773d03e12c88610c57675d59ab03ae7cfe8cddf42",
-  "registry_hash": "4832353eb138db4a08eaa01d1076bed12af12f6433890210d70bd676ab2efc08",
-  "model": "qwen3.5:4b",
-  "model_digest": "2a654d98e6fba55d452b7043684e9b57a947e393bbffa62485a7aac05ee4eefd",
-  "scenario_sha256": "f980bc7c57d43005d3b6b6bd50ef3a36170642307f5bf8f231476adcb95ae851",
-  "record_count": 11,
-  "head": "c83e2f3b9c47398d45e1ea7f37d733034e9c2e0c6d546b6042c90c1ce7dd14c6",
-  "public_key_id": "ed25519:b43372bdc6155e02",
-  "recorded_at_utc": "2026-12-07T18:00:44.625Z",
-  "scenario_11_sha256": "531e0fdf7420d7ce5e34e869f5708742fef2d3a469022629c5100ee81edd2074",
-  "scenario_11_recorded_at_utc": "2026-12-07T18:00:59.799Z"
+  "kit_version": "2026-12-24",
+  "snapshot_at_utc": "2026-12-24T19:22:02.155Z",
+  "source_site": "https://verianchor.com",
+  "engine": "verianchor-new-architecture",
+  "model": "Qwen3.6-35B-A3B",
+  "policy_version": "9.7 (governance decisions 2 and 3); the sample audit record was produced under policy 0.1-eval on 2026-12-22",
+  "public_key_id": "ed25519:d9ced06fb429914f",
+  "public_key_fingerprint": "sha256:d9ced06fb429914f9b8ae125ed6b3191",
+  "public_key_source": "https://verianchor.com/api/engine/pubkey",
+  "record_count": 3,
+  "record_ids": [
+    "d763b15a-2e6a-4a8b-bd77-3c922d89cd20",
+    "bd8c91e4-27cc-49e6-97c3-9c0bfdaea146",
+    "7bb93a1a-12d6-4115-a295-52e31f0dcf30"
+  ],
+  "records": [
+    {
+      "record_id": "d763b15a-2e6a-4a8b-bd77-3c922d89cd20",
+      "decision": "BLOCK",
+      "gate": "G-premodel",
+      "timestamp": "2026-12-22T02:02:16.449Z",
+      "policy_version": "0.1-eval",
+      "engine_seq": 666,
+      "source": "https://verianchor.com/security/sample-audit-bundle.json"
+    },
+    {
+      "record_id": "bd8c91e4-27cc-49e6-97c3-9c0bfdaea146",
+      "decision": "ALLOW",
+      "gate": "G-none",
+      "timestamp": "2026-12-24T19:18:51.111Z",
+      "policy_version": "9.7",
+      "engine_seq": 2858,
+      "source": "https://verianchor.com/api/governance/1/record"
+    },
+    {
+      "record_id": "7bb93a1a-12d6-4115-a295-52e31f0dcf30",
+      "decision": "BLOCK",
+      "gate": "G-premodel",
+      "timestamp": "2026-12-24T19:18:51.310Z",
+      "policy_version": "9.7",
+      "engine_seq": 2859,
+      "source": "https://verianchor.com/api/governance/2/record"
+    }
+  ],
+  "note": "Synthetic demo data only. The governance rows on verianchor.com are seeded demo rows and can change; the sample audit record is a fixed record. Live records can always be fetched from the source URLs above and checked with node verify.js --record <file>."
 }
